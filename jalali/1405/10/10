@@ -505,6 +505,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "PYA2305": {
+      "flight_number": "PYA2305",
+      "airline": {
+        "en": "Pouya Air",
+        "fa": "پويا"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T20:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "EMB145",
+      "first_seen": "2026-12-31T02:32:12+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
