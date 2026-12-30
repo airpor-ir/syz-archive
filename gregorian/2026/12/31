@@ -62,6 +62,47 @@
       "gone_at": null,
       "history": []
     },
+    "PRS4491": {
+      "flight_number": "PRS4491",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T09:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "CRJ200",
+      "first_seen": "2026-12-30T20:44:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-30T22:39:01+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T10:45:00",
+              "2026-12-31T09:15:00"
+            ]
+          }
+        }
+      ]
+    },
     "AXV7706": {
       "flight_number": "AXV7706",
       "airline": {
@@ -155,37 +196,6 @@
       "gone_at": null,
       "history": []
     },
-    "PRS4491": {
-      "flight_number": "PRS4491",
-      "airline": {
-        "en": "Pars Air",
-        "fa": "پارس"
-      },
-      "airport": {
-        "en": "Ahvaz",
-        "fa": "اهواز"
-      },
-      "flight_type": "domestic",
-      "scheduled": "2026-12-31T10:45:00",
-      "estimated": null,
-      "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
-      "remark": null,
-      "board_status": {
-        "en": null,
-        "fa": "طبق برنامه"
-      },
-      "belt": null,
-      "board_registration": null,
-      "board_aircraft": "CRJ200",
-      "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
-      "history": []
-    },
     "RAI7559": {
       "flight_number": "RAI7559",
       "airline": {
@@ -247,6 +257,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "IRB924": {
+      "flight_number": "IRB924",
+      "airline": {
+        "en": "Iran Airtour",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T16:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "MD83",
+      "first_seen": "2026-12-30T22:39:01+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -261,7 +302,7 @@
         "fa": "اهواز"
       },
       "flight_type": "domestic",
-      "scheduled": "2026-12-31T08:00:00",
+      "scheduled": "2026-12-31T06:30:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -281,7 +322,17 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:39:01+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T08:00:00",
+              "2026-12-31T06:30:00"
+            ]
+          }
+        }
+      ]
     },
     "PRS5448": {
       "flight_number": "PRS5448",
@@ -381,6 +432,49 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "PRS5472": {
+      "flight_number": "PRS5472",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": "international",
+      "scheduled": "2026-12-31T10:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "CRJ200",
+      "first_seen": "2026-12-30T20:44:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-30T22:39:01+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T11:45:00",
+              "2026-12-31T10:15:00"
+            ]
+          }
+        }
+      ]
     },
     "AXV7707": {
       "flight_number": "AXV7707",
@@ -509,39 +603,6 @@
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "B737-400",
-      "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
-      "history": []
-    },
-    "PRS5472": {
-      "flight_number": "PRS5472",
-      "airline": {
-        "en": "Pars Air",
-        "fa": "پارس"
-      },
-      "airport": {
-        "en": "Najaf",
-        "fa": "نجف"
-      },
-      "flight_type": "international",
-      "scheduled": "2026-12-31T11:45:00",
-      "estimated": null,
-      "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
-      "remark": null,
-      "board_status": {
-        "en": null,
-        "fa": "طبق برنامه"
-      },
-      "gate": null,
-      "check_in_text": null,
-      "id_control": null,
-      "board_registration": null,
-      "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
