@@ -11,7 +11,7 @@
         "fa": "تهران"
       },
       "flight_type": "domestic",
-      "scheduled": "2026-12-31T08:25:00",
+      "scheduled": "2026-12-31T08:30:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -29,7 +29,17 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T07:42:17+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T08:25:00",
+              "2026-12-31T08:30:00"
+            ]
+          }
+        }
+      ]
     },
     "RAI7524": {
       "flight_number": "RAI7524",
@@ -207,7 +217,7 @@
         "fa": "كيش"
       },
       "flight_type": "domestic",
-      "scheduled": "2026-12-31T11:30:00",
+      "scheduled": "2026-12-31T11:35:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -225,7 +235,17 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T07:42:17+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T11:30:00",
+              "2026-12-31T11:35:00"
+            ]
+          }
+        }
+      ]
     },
     "PRS4423": {
       "flight_number": "PRS4423",
@@ -999,7 +1019,7 @@
         "fa": "كيش"
       },
       "flight_type": "domestic",
-      "scheduled": "2026-12-31T09:05:00",
+      "scheduled": "2026-12-31T09:10:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -1019,7 +1039,17 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T07:42:17+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T09:05:00",
+              "2026-12-31T09:10:00"
+            ]
+          }
+        }
+      ]
     },
     "RAI7525": {
       "flight_number": "RAI7525",
@@ -1068,14 +1098,14 @@
       "scheduled": "2026-12-31T10:15:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": null,
@@ -1092,6 +1122,35 @@
             "scheduled": [
               "2026-12-31T11:45:00",
               "2026-12-31T10:15:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T07:42:17+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }
