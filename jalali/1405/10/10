@@ -987,13 +987,10 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": {
-        "en": "Baggage Claim Closed",
-        "fa": "پایان دریافت بار"
-      },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "نشست17:15 | پایان دریافت بار"
+        "fa": "نشست17:15"
       },
       "belt": null,
       "board_registration": null,
@@ -1072,6 +1069,28 @@
               {
                 "en": null,
                 "fa": "نشست17:15 | پایان دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:41:39+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست17:15 | پایان دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست17:15"
               }
             ]
           }
@@ -1272,14 +1291,14 @@
       "scheduled": "2026-12-31T19:00:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": null,
+        "fa": "منتظر اعلام بعدی"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "منتظر اعلام بعدی"
       },
       "belt": null,
       "board_registration": null,
@@ -1287,7 +1306,37 @@
       "first_seen": "2026-12-31T02:25:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T18:41:39+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": null,
+                "fa": "منتظر اعلام بعدی"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "منتظر اعلام بعدی"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRB9730": {
       "flight_number": "IRB9730",
@@ -3217,15 +3266,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T17:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T18:35:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد18:35"
       },
       "gate": null,
       "check_in_text": "7-8",
@@ -3365,6 +3414,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:41:39+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T18:35:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد18:35"
               }
             ]
           }
