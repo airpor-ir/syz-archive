@@ -1826,15 +1826,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T22:10:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T22:29:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست22:29 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1842,7 +1845,44 @@
       "first_seen": "2026-12-31T04:12:11+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T22:29:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:29 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "FPI7401": {
       "flight_number": "FPI7401",
@@ -4566,12 +4606,12 @@
         "fa": "تاخیردارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد22:50 | پذیرش مسافر"
+        "fa": "تاخیردارد22:50 | پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "16-17",
@@ -4634,6 +4674,31 @@
             "check_in_text": [
               null,
               "16-17"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:31:34+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد22:50 | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد22:50 | پایان پذیرش مسافر"
+              }
             ]
           }
         }
