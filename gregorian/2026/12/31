@@ -3314,12 +3314,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "2",
@@ -3387,6 +3387,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T17:41:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3406,15 +3431,15 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
-      "check_in_text": "3",
+      "check_in_text": null,
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "CRJ200",
@@ -3492,6 +3517,35 @@
                 "en": null,
                 "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:41:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "check_in_text": [
+              "3",
+              null
             ]
           }
         }
