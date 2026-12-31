@@ -32,6 +32,39 @@
       "sources": [
         "board THR"
       ]
+    },
+    "PYA2314": {
+      "flight_number": "PYA2314",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5623": {
+      "flight_number": "TBZ5623",
+      "registration": "EP-TAF",
+      "type": null,
+      "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4303": {
+      "flight_number": "SHI4303",
+      "registration": "EP-FSV",
+      "type": null,
+      "icao24": "731a76",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
     }
   },
   "departures": {
@@ -84,6 +117,28 @@
       "registration": "EP-NEC",
       "type": null,
       "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5624": {
+      "flight_number": "TBZ5624",
+      "registration": "EP-TAF",
+      "type": null,
+      "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PYA2315": {
+      "flight_number": "PYA2315",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
