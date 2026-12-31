@@ -1958,16 +1958,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T23:59:00",
-      "estimated": "2027-01-01T01:00:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2027-01-01T01:06:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد01:00"
+        "fa": "نشست01:06 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -2001,6 +2004,46 @@
               {
                 "en": null,
                 "fa": "تاخیردارد01:00"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T01:11:32+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-01T01:00:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2027-01-01T01:06:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد01:00"
+              },
+              {
+                "en": null,
+                "fa": "نشست01:06 | دریافت بار"
               }
             ]
           }
