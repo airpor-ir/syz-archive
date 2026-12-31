@@ -323,6 +323,72 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "IRA3376": {
+      "flight_number": "IRA3376",
+      "airline": {
+        "en": "Iran Air",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "ATR",
+      "first_seen": "2026-12-31T17:01:46+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "PRS4486": {
+      "flight_number": "PRS4486",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Bandar Abbas",
+        "fa": "بندرعباس"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "CRJ200",
+      "first_seen": "2026-12-31T17:01:46+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
