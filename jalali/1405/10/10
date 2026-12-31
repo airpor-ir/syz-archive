@@ -421,12 +421,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست10:45 | دریافت بار"
+        "fa": "نشست10:45 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -482,6 +482,31 @@
               {
                 "en": null,
                 "fa": "نشست10:45 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:02:14+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست10:45 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست10:45 | پایان دریافت بار"
               }
             ]
           }
@@ -610,10 +635,19 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T11:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": null,
-      "board_status": null,
+      "actual": "2026-12-31T11:55:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "نشست11:55 | دریافت بار"
+      },
       "belt": null,
       "board_registration": null,
       "board_aircraft": "EMB145",
@@ -650,6 +684,36 @@
                 "fa": "طبق برنامه"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:02:14+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T11:55:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              null,
+              {
+                "en": null,
+                "fa": "نشست11:55 | دریافت بار"
+              }
             ]
           }
         }
