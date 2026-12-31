@@ -1,0 +1,94 @@
+{
+  "arrivals": {
+    "RAI7540": {
+      "flight_number": "RAI7540",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "AXV7706": {
+      "flight_number": "AXV7706",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "VRH5836": {
+      "flight_number": "VRH5836",
+      "registration": "EP-VAR",
+      "type": null,
+      "icao24": "735832",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRC3791": {
+      "flight_number": "IRC3791",
+      "registration": "EP-ASR",
+      "type": null,
+      "icao24": "730672",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "AXV7707": {
+      "flight_number": "AXV7707",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRA3376": {
+      "flight_number": "IRA3376",
+      "registration": "EP-ITJ",
+      "type": "AT76",
+      "icao24": "73268a",
+      "tracked_from": "2026-12-31T11:03:00+03:30",
+      "tracked_to": "2026-12-31T11:03:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "VRH5837": {
+      "flight_number": "VRH5837",
+      "registration": "EP-VAR",
+      "type": null,
+      "icao24": "735832",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7541": {
+      "flight_number": "RAI7541",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
