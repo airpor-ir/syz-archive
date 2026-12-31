@@ -19,12 +19,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست00:10 | دریافت بار"
+        "fa": "نشست00:10 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -65,6 +65,31 @@
               {
                 "en": null,
                 "fa": "نشست00:10 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T01:01:37+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست00:10 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:10 | پایان دریافت بار"
               }
             ]
           }
