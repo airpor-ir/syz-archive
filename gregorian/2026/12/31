@@ -336,8 +336,8 @@
       "board_registration": null,
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T21:41:45+03:30",
+      "gone_at": "2026-12-31T21:51:33+03:30",
       "history": [
         {
           "at": "2026-12-31T10:02:08+03:30",
@@ -1736,12 +1736,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست21:00 | دریافت بار"
+        "fa": "نشست21:00 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1782,6 +1782,31 @@
               {
                 "en": null,
                 "fa": "نشست21:00 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T21:51:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست21:00 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست21:00 | پایان دریافت بار"
               }
             ]
           }
@@ -2382,8 +2407,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T21:41:45+03:30",
+      "gone_at": "2026-12-31T21:51:33+03:30",
       "history": [
         {
           "at": "2026-12-31T07:42:17+03:30",
@@ -4910,24 +4935,58 @@
       "scheduled": "2026-12-31T23:10:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T05:12:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T21:51:33+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3-4"
+            ]
+          }
+        }
+      ]
     }
   }
 }
