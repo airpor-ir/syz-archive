@@ -1609,15 +1609,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T20:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T20:11:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست20:11 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1625,7 +1628,44 @@
       "first_seen": "2026-12-31T02:25:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:21:38+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T20:11:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست20:11 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "PYA2305": {
       "flight_number": "PYA2305",
@@ -4536,24 +4576,58 @@
       "scheduled": "2026-12-31T21:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T03:32:14+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:21:38+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "4"
+            ]
+          }
+        }
+      ]
     },
     "CPN049": {
       "flight_number": "CPN049",
