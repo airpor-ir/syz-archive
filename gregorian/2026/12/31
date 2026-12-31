@@ -325,12 +325,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست09:50 | دریافت بار"
+        "fa": "نشست09:50 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -374,6 +374,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T10:52:24+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست09:50 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست09:50 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -390,15 +415,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T10:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T10:45:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست10:45"
       },
       "belt": null,
       "board_registration": null,
@@ -406,7 +431,37 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T10:52:24+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T10:45:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست10:45"
+              }
+            ]
+          }
+        }
+      ]
     },
     "VRH5836": {
       "flight_number": "VRH5836",
@@ -1862,12 +1917,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر | در حال سوار شدن"
+        "fa": "پذیرش مسافر | آماده پرواز"
       },
       "gate": null,
       "check_in_text": "5-6",
@@ -1947,6 +2002,31 @@
               {
                 "en": null,
                 "fa": "پذیرش مسافر | در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T10:52:24+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | آماده پرواز"
               }
             ]
           }
@@ -2233,24 +2313,58 @@
       "scheduled": "2026-12-31T12:10:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "2",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T10:52:24+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "IRB925": {
       "flight_number": "IRB925",
