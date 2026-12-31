@@ -1454,16 +1454,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T20:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T21:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد21:50"
       },
       "belt": null,
       "board_registration": null,
@@ -1471,7 +1471,37 @@
       "first_seen": "2026-12-31T02:25:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T19:11:38+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T21:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد21:50"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRA3377": {
       "flight_number": "IRA3377",
@@ -4116,7 +4146,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر | در حال سوار شدن"
+        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "2-4",
@@ -4190,6 +4220,21 @@
               {
                 "en": null,
                 "fa": "پذیرش مسافر | در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:11:38+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
               }
             ]
           }
