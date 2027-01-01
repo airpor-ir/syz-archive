@@ -1,0 +1,94 @@
+{
+  "arrivals": {
+    "QSM1260": {
+      "flight_number": "QSM1260",
+      "registration": "EP-FQI",
+      "type": null,
+      "icao24": "731a29",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ISP1808": {
+      "flight_number": "ISP1808",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IZG4010": {
+      "flight_number": "IZG4010",
+      "registration": "EP-ZAT",
+      "type": null,
+      "icao24": "736834",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "MEH4170": {
+      "flight_number": "MEH4170",
+      "registration": "EP-MRA",
+      "type": null,
+      "icao24": "733641",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "ISP1809": {
+      "flight_number": "ISP1809",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "QSM1261": {
+      "flight_number": "QSM1261",
+      "registration": "EP-FQI",
+      "type": null,
+      "icao24": "731a29",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IZG4011": {
+      "flight_number": "IZG4011",
+      "registration": "EP-ZAT",
+      "type": null,
+      "icao24": "736834",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "MEH4171": {
+      "flight_number": "MEH4171",
+      "registration": "EP-MRA",
+      "type": null,
+      "icao24": "733641",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
