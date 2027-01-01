@@ -397,8 +397,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T17:21:32+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -468,8 +468,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T17:41:50+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -539,8 +539,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T18:11:36+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -610,8 +610,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T19:21:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -681,8 +681,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T20:31:32+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -752,8 +752,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T21:21:34+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -848,8 +848,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-31T22:11:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -981,8 +981,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T22:21:33+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T16:41:33+03:30",
@@ -1085,8 +1085,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2026-12-31T23:21:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:33+03:30",
@@ -1156,8 +1156,8 @@
       "board_registration": null,
       "board_aircraft": "RJ100",
       "first_seen": "2027-01-01T00:43:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:33+03:30",
@@ -1227,8 +1227,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2027-01-01T00:43:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:33+03:30",
@@ -1298,8 +1298,8 @@
       "board_registration": null,
       "board_aircraft": "ATR",
       "first_seen": "2027-01-01T01:41:34+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:33+03:30",
@@ -1394,8 +1394,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T22:51:31+03:30",
@@ -1465,8 +1465,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T22:51:31+03:30",
@@ -1536,8 +1536,8 @@
       "board_registration": null,
       "board_aircraft": "737-400",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T22:51:31+03:30",
@@ -1604,8 +1604,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": []
     },
     "PRS4406": {
@@ -1635,8 +1635,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": []
     },
     "NSN4616": {
@@ -1666,8 +1666,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": []
     }
   },
@@ -2132,8 +2132,8 @@
       "board_registration": null,
       "board_aircraft": "ATR",
       "first_seen": "2026-12-31T17:01:46+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T10:41:31+03:30",
@@ -2265,8 +2265,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T17:01:46+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T10:41:31+03:30",
@@ -2365,8 +2365,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T18:21:39+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -2432,8 +2432,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T18:41:39+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -2499,8 +2499,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T19:01:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -2599,8 +2599,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T20:31:32+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -2666,8 +2666,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T22:01:33+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -2766,8 +2766,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T22:31:34+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T15:33:27+03:30",
@@ -2866,8 +2866,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-31T23:11:35+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T16:41:33+03:30",
@@ -2966,8 +2966,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T23:21:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T16:41:33+03:30",
@@ -3066,8 +3066,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2027-01-01T00:43:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T16:41:33+03:30",
@@ -3166,8 +3166,8 @@
       "board_registration": null,
       "board_aircraft": "RJ100",
       "first_seen": "2027-01-01T00:43:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:33+03:30",
@@ -3233,8 +3233,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2027-01-01T00:43:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:33+03:30",
@@ -3300,8 +3300,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T22:51:31+03:30",
@@ -3367,8 +3367,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T22:51:31+03:30",
@@ -3434,8 +3434,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T22:51:31+03:30",
@@ -3501,8 +3501,8 @@
       "board_registration": null,
       "board_aircraft": "737-400",
       "first_seen": "2027-01-01T10:41:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:51:31+03:30",
+      "gone_at": "2027-01-02T02:01:33+03:30",
       "history": [
         {
           "at": "2027-01-01T22:51:31+03:30",
