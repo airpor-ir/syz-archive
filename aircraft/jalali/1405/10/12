@@ -1,0 +1,16 @@
+{
+  "arrivals": {},
+  "departures": {
+    "NSN4617": {
+      "flight_number": "NSN4617",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
